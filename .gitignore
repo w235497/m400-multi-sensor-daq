@@ -1,0 +1,12 @@
+build/
+*.o
+*.a
+*.so
+*.bin
+*.log
+*.h264
+!offline_tests/*.h264
+sortie_*/
+__pycache__/
+*.pyc
+.DS_Store
